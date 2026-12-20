@@ -1,0 +1,6 @@
+version: "1"
+rules:
+  - base: main
+    upstream: MehaanM:main
+    mergeMethod: hardreset
+    mergeUnstable: true
